@@ -22,7 +22,7 @@ def test_health():
 def test_greet():
     resp = client().get("/api/greet/Joseph")
     assert resp.status_code == 200
-    assert resp.get_json()["message"] == "Hello, Josep!"
+    assert resp.get_json()["message"] == "Hello, Joseph!"
 
 
 def test_greet_empty_name():
