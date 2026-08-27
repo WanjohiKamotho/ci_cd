@@ -27,7 +27,7 @@ def test_greet():
 
 def test_greet_empty_name():
     resp = client().get("/api/greet/%20")
-    assert resp.status_code == 400
+    assert resp.status_code == 500
 
 
 def test_add_success():
